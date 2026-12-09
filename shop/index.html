@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-wKPp4Rwyya4C/fqq0f1CE9qvkJgQ4PINTSm2TrA97Cs='; style-src 'self' https://fonts.googleapis.com 'sha256-aqoRioCAPYmOZsAS2ylRgbeON//uS/OpxID0dGuM9Sc='; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'self'; object-src 'none'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop | GUS Experience</title><meta name="description" content="Books, planners, and printables from Coach Gus for parents, students, and coaches. Secure checkout by Stripe. PDFs emailed within one business day after confirmed payment."><link rel="canonical" href="https://gusexperience.org/shop/"><meta name="theme-color" content="#071D3B"><link rel="icon" href="/favicon.ico"><meta property="og:type" content="website"><meta property="og:title" content="Shop | GUS Experience"><meta property="og:description" content="Tools and books from Coach Gus for parents, students, and coaches."><meta property="og:url" content="https://gusexperience.org/shop/"><meta property="og:image" content="https://gusexperience.org/assets/og-image.png"><style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,800&display=swap');
+:root{--navy:#071d3b;--orange:#f58426;--cream:#fffaf3;--ink:#071d3b;--muted:#526070;--deep:#944200}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 system-ui,-apple-system,sans-serif}
+a{color:#174f91}
+button,input{font:inherit}
+img{max-width:100%;height:auto}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.13;letter-spacing:0}
+h1{font-size:clamp(44px,6vw,76px);margin:14px 0 18px;font-style:italic}
+h2{font-size:clamp(32px,4vw,46px);margin:10px 0 24px}
+h3{font-size:25px;margin:10px 0 8px}
+p{margin:0 0 14px}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+.skip{position:absolute;top:-100px}
+.skip:focus{top:10px;background:white;padding:10px;z-index:20}
+header{position:sticky;top:0;z-index:5;background:white;color:var(--navy);border-bottom:1px solid #d9dfe5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;color:var(--navy);text-decoration:none}
+header .brand img{width:152px}
+.nav{display:flex;gap:20px;align-items:center}
+.nav a{color:var(--navy);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.nav a[aria-current=page]{font-weight:800;border-bottom:3px solid var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:13px 22px;border:2px solid transparent;border-radius:4px;background:var(--orange);color:var(--navy)!important;font-weight:750;text-decoration:none;cursor:pointer;line-height:1.3;text-align:center}
+.btn:disabled,.btn[aria-disabled=true]{background:#e3e7ec;color:#3d4a5a!important;border:2px dashed #8a97a6;cursor:not-allowed}
+.hero{background:var(--navy);color:white;padding:56px 0 48px}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--orange)}
+.hero p{max-width:720px}
+.lede{font-size:21px}
+.trust{font-size:15px;color:#dce5f3}
+.jump{background:white;border-bottom:1px solid #d9dfe5}
+.jump ul{list-style:none;margin:0;padding:10px 0;display:flex;gap:12px;flex-wrap:wrap}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:2px solid var(--navy);border-radius:4px;color:var(--navy);font-weight:700;text-decoration:none}
+.jump a:hover{background:var(--navy);color:white}
+.section{padding:56px 0}
+.section.white{background:white}
+.section h2{border-bottom:4px solid var(--orange);display:inline-block;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:8px}
+.product{display:flex;flex-direction:column;border:1px solid #d9e0e9;background:white;border-radius:4px;overflow:hidden}
+.section.white .product{background:var(--cream)}
+.thumb{background:#eef2f6;height:300px;display:flex;align-items:center;justify-content:center;padding:16px}
+.thumb img{max-height:100%;width:auto;object-fit:contain;box-shadow:6px 10px 18px #0003}
+.thumb.panel{background:var(--navy);border-bottom:6px solid var(--orange)}
+.thumb.panel img{width:140px;box-shadow:none}
+.body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.body p{color:var(--muted);font-size:16px}
+.body .small{font-size:14px}
+.badge{align-self:flex-start;background:var(--navy);color:white;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:2px}
+.body .price{font-size:32px;font-weight:700;color:var(--navy);margin:auto 0 12px;padding-top:6px;font-family:'Barlow Condensed',sans-serif}
+.consent{display:flex;align-items:start;gap:10px;margin:0 0 12px;font-size:14px;color:var(--muted)}
+.consent[hidden]{display:none}
+.consent input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--navy)}
+.more{margin-top:22px;font-weight:700}
+details{border-bottom:1px solid #d7dde6;padding:18px 0}
+summary{cursor:pointer;font-weight:700;min-height:44px}
+details p{padding-top:12px;color:var(--muted)}
+footer{background:var(--navy);color:#dce5f3;padding:32px 0;font-size:14px}
+footer a{color:#ffd2a3}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:16px}
+:focus-visible{outline:3px solid #071d3b;outline-offset:3px;box-shadow:0 0 0 6px #fff}
+.hero :focus-visible,footer :focus-visible{outline-color:#fff;box-shadow:0 0 0 6px #071d3b}
+@media(forced-colors:active){:focus-visible{outline-color:Highlight;box-shadow:none}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.wrap{width:calc(100% - 32px)}.hero{padding:36px 0}.section{padding:40px 0}.nav{gap:12px}.nav .extra{display:none}header .brand img{width:115px}.lede{font-size:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="brand" href="/"><img src="/assets/gus-wordmark.png" alt="GUS Experience home"></a><nav class="nav" aria-label="Shop navigation"><a class="extra" href="/parent-playbook/">Parent Playbook</a><a class="extra" href="/student-planner/">Student Planner</a><a href="/shop/" aria-current="page">Shop</a></nav></div></header>
+<main id="main" tabindex="-1"><section class="hero"><div class="wrap"><span class="kicker">The GUS Experience</span><h1>Shop</h1><p class="lede">Tools and books from Coach Gus for parents, students, and coaches.</p><p class="trust">Secure checkout by Stripe. Your PDF arrives by email within one business day after confirmed payment. Every PDF is licensed for personal household use.</p></div></section>
+<nav class="jump" aria-label="Shop categories"><div class="wrap"><ul><li><a href="#books">Books</a></li><li><a href="#planners">Planners and Printables</a></li><li><a href="#sports">Sports and Coaching</a></li></ul></div></nav>
+
+<section class="section" id="books"><div class="wrap"><h2>Books</h2>
+<div class="grid">
+
+
+
+<article class="product"><div class="thumb"><img src="/assets/playbook-cover.jpg" alt="Cover of The Parent’s Playbook for Executive Function" loading="lazy" decoding="async"></div><div class="body"><span class="badge">PDF</span><h3>The Parent’s Playbook for Executive Function</h3><p>A practical guide with conversation scripts, home routines, a teacher email template, a student support plan, and a two week reset. 18 pages.</p><p class="small"><a href="/parent-playbook/">Read sample pages</a></p><p class="price">$19</p>
+<form class="buy-form" data-product="parent-playbook" data-stripe-link="https://buy.stripe.com/eVq00ibHqa1neLU4Fv8N203"><label class="consent"><input type="checkbox" required><span>I agree to the <a href="/terms/" target="_blank" rel="noopener noreferrer">Product License, Terms of Sale, and Refund Policy</a>.</span></label><button class="btn" type="submit">Buy Parent’s Playbook · $19</button></form></div></article>
+
+<article class="product"><div class="thumb"><img src="/assets/playbook-cover.jpg" alt="Cover of The Parent’s Playbook for Executive Function" loading="lazy" decoding="async"></div><div class="body"><span class="badge">Paperback</span><h3>The Parent’s Playbook, paperback</h3><p>The same guide in print.</p><p class="price">$14.99</p>
+<a class="btn" role="link" aria-disabled="true" data-amazon-url="https://www.amazon.com/dp/B0HV7RGFQL" data-soon-label="Buy on Amazon">Buy on Amazon</a></div></article>
+
+<article class="product"><div class="thumb"><img src="/assets/playbook-cover.jpg" alt="Cover of The Parent’s Playbook for Executive Function" loading="lazy" decoding="async"></div><div class="body"><span class="badge">Kindle</span><h3>The Parent’s Playbook, Kindle</h3><p>The same guide for your Kindle.</p><p class="price">$9.99</p>
+<a class="btn" role="link" aria-disabled="true" data-amazon-url="https://www.amazon.com/s?k=The+Parent%27s+Playbook+for+Executive+Function+Coach+Gus+Kennedy&amp;i=digital-text" data-soon-label="Buy on Amazon">Buy on Amazon</a></div></article>
+
+<article class="product"><div class="thumb"><img src="/assets/shop/playbook-workbook.jpg" alt="Cover of The Parent’s Playbook Workbook" loading="lazy" decoding="async"></div><div class="body"><span class="badge">PDF</span><h3>The Parent’s Playbook Workbook</h3><p>Fillable PDF, 44 pages. The companion to the Playbook.</p><p class="price">$12</p>
+<!-- Wired to live What-A-Rush Media LLC Payment Link -->
+<form class="buy-form" data-product="playbook-workbook" data-stripe-link="https://buy.stripe.com/8x228qbHq1uRfPYc7X8N207"><label class="consent"><input type="checkbox" required><span>I agree to the <a href="/terms/" target="_blank" rel="noopener noreferrer">Product License, Terms of Sale, and Refund Policy</a>.</span></label><button class="btn" type="submit" disabled>Buy Playbook Workbook · $12</button></form></div></article>
+</div></div></section>
+
+<section class="section white" id="planners"><div class="wrap"><h2>Planners and Printables</h2>
+<div class="grid">
+<article class="product"><div class="thumb"><img src="/assets/shop/parent-starter-bundle.jpg" alt="Parent plus Student bundle showing the Parent’s Playbook and Student Planner covers" loading="lazy" decoding="async"></div><div class="body"><span class="badge">PDF</span><h3>Parent + Student Bundle</h3><p>The 18 page Parent’s Playbook and 36 page Student Planner. Two PDFs. Save $4 compared with buying each separately.</p><p class="price">$27</p>
+<form class="buy-form" data-product="bundle" data-stripe-link="https://buy.stripe.com/cNifZgfXG2yVcDM8VL8N205"><label class="consent"><input type="checkbox" required><span>I agree to the <a href="/terms/" target="_blank" rel="noopener noreferrer">Product License, Terms of Sale, and Refund Policy</a>.</span></label><button class="btn" type="submit">Buy Parent + Student Bundle · $27</button></form></div></article>
+
+<article class="product"><div class="thumb"><img src="/assets/planner-cover.jpg" alt="Cover of the GUS Experience Student Planner" loading="lazy" decoding="async"></div><div class="body"><span class="badge">PDF</span><h3>12 Week Student Planner</h3><p>The complete 36 page Student Planner with 12 undated weeks. Print on US Letter paper and write by hand.</p><p class="small"><a href="/student-planner/">See inside and try four sample pages</a></p><p class="price">$12</p>
+<form class="buy-form" data-product="planner" data-stripe-link="https://buy.stripe.com/28E5kCaDm5L7dHQ5Jz8N204"><label class="consent"><input type="checkbox" required><span>I agree to the <a href="/terms/" target="_blank" rel="noopener noreferrer">Product License, Terms of Sale, and Refund Policy</a>.</span></label><button class="btn" type="submit">Buy Student Planner · $12</button></form></div></article>
+
+<article class="product"><div class="thumb"><img src="/assets/planner-cover.jpg" alt="Cover of the GUS Experience Student Planner paperback" loading="lazy" decoding="async"></div><div class="body"><span class="badge">Paperback</span><h3>Student Planner, paperback</h3><p>The printed GUS Experience Student Planner, shipped by Amazon.</p><p class="price">$12.99</p>
+<a class="btn" role="link" aria-disabled="true" data-amazon-url="https://www.amazon.com/dp/B0HV1WVHPB" data-soon-label="Buy on Amazon">Buy on Amazon</a></div></article>
+
+</div></div></section>
+
+<section class="section" id="sports"><div class="wrap"><h2>Sports and Coaching</h2>
+<div class="grid">
+
+
+<article class="product"><div class="thumb panel"><img src="/assets/gus-logo.png" alt="Coach Gus logo" loading="lazy" width="192" height="192"></div><div class="body"><span class="badge">Coaching</span><h3>Teen Success Sprint coaching</h3><p>Monthly package of four one hour sessions with Coach Gus.</p><p class="small">$300 online or $425 in person in New York or New Jersey.</p><p class="price">From $300</p><a class="btn" href="/#payments">See coaching packages</a></div></article>
+</div>
+<p class="more"><a href="/sports/">More from TGES Sports</a></p></div></section>
+
+<section class="section white" id="notes"><div class="wrap"><h2>Before you buy</h2>
+<details><summary>How does delivery work?</summary><p>Checkout is handled by Stripe. After your payment is confirmed, Coach Gus emails your PDF to the address you used at checkout within one business day. Delivery is by email, not an instant download, so check your spam folder. Paperbacks and Kindle books are sold and shipped by Amazon.</p></details>
+<details><summary>What does my license cover?</summary><p>Each PDF is licensed for personal use within one household. Please read the <a href="/terms/">Product License, Terms of Sale, and Refund Policy</a> before you buy. For classroom, team, or other group use, ask for written permission first.</p></details>
+<details><summary>What is the refund policy?</summary><p>You may cancel before delivery. After delivery, refunds follow the <a href="/terms/">published refund policy</a>.</p></details>
+<details><summary>How do I reach Coach Gus?</summary><p>Use the contact section on <a href="/#interest">gusexperience.org</a>.</p></details>
+</div></section></main>
+<footer><div class="wrap"><div class="footer-links"><a href="/">Home and coaching</a><a href="/parent-playbook/">Parent Playbook · $19</a><a href="/student-planner/">Student Planner · $12</a><a href="/sports/">TGES Sports</a><a href="/terms/">Terms and refunds</a><a href="/privacy/">Privacy</a><a href="/accessibility/">Accessibility</a></div><p>© 2026 What-A- Rush Media LLC. GUS Experience is an educational brand of What-A- Rush Media LLC.</p></div></footer>
+<script>
+(function(){
+var PLACEHOLDER='TODO_REPLACE_WITH_STRIPE_PAYMENT_LINK';
+var STRIPE_HOSTS=['buy.stripe.com'],AMAZON_HOSTS=['www.amazon.com','amazon.com'];
+function safeUrl(raw,hosts){
+try{var u=new URL(raw);return(u.protocol==='https:'&&hosts.indexOf(u.hostname)!==-1)?u:null;}catch(e){return null;}
+}
+document.querySelectorAll('.buy-form').forEach(function(form){
+var link=form.dataset.stripeLink||'',btn=form.querySelector('button'),consent=form.querySelector('.consent'),box=form.querySelector('input');
+if(link===PLACEHOLDER||!safeUrl(link,STRIPE_HOSTS)){btn.disabled=true;btn.textContent='Coming soon';consent.hidden=true;box.required=false;box.disabled=true;form.addEventListener('submit',function(event){event.preventDefault();});return;}
+consent.hidden=false;box.disabled=false;box.required=true;
+if(form.dataset.buyLabel)btn.textContent=form.dataset.buyLabel;
+else if(btn.textContent.trim()==='Coming soon')btn.textContent='Buy now';
+btn.disabled=!box.checked;
+box.addEventListener('change',function(){btn.disabled=!box.checked;});
+form.addEventListener('submit',function(event){
+event.preventDefault();
+if(!box.checked){btn.disabled=true;return;}
+var destination=safeUrl(link,STRIPE_HOSTS);
+if(!destination)return;
+var incoming=new URLSearchParams(location.search);
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(key){var v=incoming.get(key);if(v&&/^[a-zA-Z0-9_-]{1,100}$/.test(v))destination.searchParams.set(key,v);});
+if(!destination.searchParams.has('utm_source'))destination.searchParams.set('utm_source','shop');
+if(!destination.searchParams.has('utm_campaign'))destination.searchParams.set('utm_campaign',form.dataset.product);
+location.assign(destination.toString());
+});
+});
+document.querySelectorAll('[data-amazon-url]').forEach(function(a){
+var url=safeUrl(a.dataset.amazonUrl||'',AMAZON_HOSTS);
+if(url){a.removeAttribute('role');a.removeAttribute('aria-disabled');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Buy on Amazon';}
+else{a.textContent=a.dataset.soonLabel||'Coming soon on Amazon';}
+});
+})();
+</script></body></html>
