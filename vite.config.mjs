@@ -15,5 +15,25 @@ export default defineConfig({
       clientFiles: ["./src/main.jsx"],
     },
   },
-  plugins: [react()],
+  plugins: [
+    react(),
+    {
+      name: "serve-static-directories",
+      configureServer(server) {
+        server.middlewares.use(rewriteStaticDirectories);
+      },
+      configurePreviewServer(server) {
+        server.middlewares.use(rewriteStaticDirectories);
+      },
+    },
+  ],
 });
+
+function rewriteStaticDirectories(req, _res, next) {
+  const url = req.url || "";
+  const path = url.split("?")[0];
+  if (/^\/(shop|parent-playbook|student-planner|privacy|terms|accessibility|sports)\/?$/.test(path)) {
+    req.url = path.replace(/\/?$/, "/") + "index.html" + (url.includes("?") ? url.slice(url.indexOf("?")) : "");
+  }
+  next();
+}
