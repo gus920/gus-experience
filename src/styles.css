@@ -86,6 +86,7 @@ html{scroll-padding-top:108px}.header{background:#071d3b}.nav-wrap{gap:22px}.bra
 
 /* Full Score free student planner app */
 .header .nav-links a.nav-full-score{color:var(--orange-ink);font-weight:800}
+.header .brand,.header .brand img{flex-shrink:0}
 .footer-grid{grid-template-columns:minmax(180px,.85fr) minmax(0,1.7fr) auto}
 .footer-links{flex-wrap:wrap;row-gap:0}
 @media(max-width:1400px){
@@ -121,3 +122,28 @@ html{scroll-padding-top:108px}.header{background:#071d3b}.nav-wrap{gap:22px}.bra
 @media(max-width:1100px){.nav-links a,.nav-links button{font-size:12px;padding:10px 6px}}
 @media(max-width:900px){.full-score-grid{grid-template-columns:1fr;gap:40px}.full-score-card{max-width:560px}.resource-actions{justify-content:center}}
 @media(max-width:600px){.full-score{padding:72px 0}.full-score-copy{text-align:center}.full-score-points{text-align:left}.full-score-copy .button,.full-score-card .button,.resource-actions .button{width:100%}.resource-actions{display:grid}.full-score-card{padding:24px 18px}.full-score-card h3{font-size:36px}}
+
+/* Keep anchored sections fully below the sticky header, with room for heading glyphs. */
+html{scroll-padding-top:0}
+main section[id]{scroll-margin-top:124px}
+#home{scroll-margin-top:0}
+.full-score{scroll-margin-top:124px;padding-top:112px;padding-bottom:112px}
+.full-score-copy h2,
+.full-score-card h3,
+.resource-copy h2,
+.product-copy h2,
+.section-heading-row h2,
+.watch-heading h2,
+.featured-story-copy h2,
+.starter-kit-copy h2,
+.interest-copy h2,
+.section-title,
+.skills h2,
+.who h2,
+.about-copy h2,
+.payment-heading h2{line-height:1.08;padding-top:.08em;overflow:visible}
+@media(max-width:600px){
+ main section[id]{scroll-margin-top:108px}
+ #home{scroll-margin-top:0}
+ .full-score{scroll-margin-top:108px;padding-top:80px;padding-bottom:80px}
+}

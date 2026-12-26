@@ -32,7 +32,9 @@ export default defineConfig({
 function rewriteStaticDirectories(req, _res, next) {
   const url = req.url || "";
   const path = url.split("?")[0];
-  if (/^\/(shop|parent-playbook|student-planner|privacy|terms|accessibility|sports)\/?$/.test(path)) {
+  if (/^\/sports\/?$/.test(path)) {
+    req.url = "/index.html" + (url.includes("?") ? url.slice(url.indexOf("?")) : "");
+  } else if (/^\/(shop|parent-playbook|student-planner|privacy|terms|accessibility)\/?$/.test(path)) {
     req.url = path.replace(/\/?$/, "/") + "index.html" + (url.includes("?") ? url.slice(url.indexOf("?")) : "");
   }
   next();

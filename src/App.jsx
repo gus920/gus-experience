@@ -19,7 +19,10 @@ export function App(){
   const destination=section.querySelector('h1,h2')||section;
   destination.setAttribute('tabindex','-1');
   destination.focus({preventScroll:true});
-  section.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  const header=document.querySelector('.header');
+  const offset=(header?.getBoundingClientRect().height||88)+32;
+  const top=Math.max(0, section.getBoundingClientRect().top+window.scrollY-offset);
+  window.scrollTo({top,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
  };
  useEffect(()=>{
   const followHash=()=>{const id=window.location.hash.slice(1);if(id)focusSection(id)};
