@@ -84,6 +84,14 @@ html{scroll-padding-top:108px}.header{background:#071d3b}.nav-wrap{gap:22px}.bra
 }
 @media(max-width:600px){.nav-links.open{max-height:calc(100dvh - 72px)}}
 
+/* Second semester banner */
+.semester-banner{background:#071d3b;color:#fff;border-bottom:4px solid #f58426}
+.semester-banner-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.semester-banner p{margin:0;line-height:1.5;font-size:15px;max-width:820px}
+.semester-banner strong{color:#ffb05a}
+.semester-banner .button{flex:none;white-space:nowrap}
+@media(max-width:700px){.semester-banner-inner{flex-direction:column;align-items:stretch;text-align:left;padding:14px 0}.semester-banner .button{width:100%}}
+
 /* Full Score free student planner app */
 .header .nav-links a.nav-full-score{color:var(--orange-ink);font-weight:800}
 .header .brand,.header .brand img{flex-shrink:0}
